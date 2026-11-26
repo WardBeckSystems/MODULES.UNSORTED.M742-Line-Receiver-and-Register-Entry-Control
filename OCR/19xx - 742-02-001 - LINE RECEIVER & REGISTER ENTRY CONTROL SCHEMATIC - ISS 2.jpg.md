@@ -34,7 +34,7 @@ Wide digital logic schematic strip (register select decoding) with title block a
 - **Words (OCR):** 32 in 28 lines: REGISTER ENTER · SEQUENCER · Rele43) · ENTER · RCCISTEX · LNTED · 2r3 R2o · REGISTER · rio · ENTER · REC ?TER · Recister
 - **Wiring (first pass):** 91 connected wire groups from 939 runs, 3 dotted junctions; labelled ends: 202 mm → 2r3, 7410; 174 mm → REGISTER; 113 mm → ZEGSTFR; 54 mm → RECSTED; 50 mm → REGISTER
 
-Every curve, box, word and wire group: [19xx - 742-02-001 - LINE RECEIVER & REGISTER ENTRY CONTROL SCHEMATIC - ISS 2 (traced).json](../SCHEMATICS/19xx%20-%20742-02-001%20-%20LINE%20RECEIVER%20%26%20REGISTER%20ENTRY%20CONTROL%20SCHEMATIC%20-%20ISS%202%20(traced).json) (the CAD file: `19xx - 742-02-001 - LINE RECEIVER & REGISTER ENTRY CONTROL SCHEMATIC - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [19xx - 742-02-001 - LINE RECEIVER & REGISTER ENTRY CONTROL SCHEMATIC - ISS 2 (traced).json](../SCHEMATICS/19xx%20-%20742-02-001%20-%20LINE%20RECEIVER%20%26%20REGISTER%20ENTRY%20CONTROL%20SCHEMATIC%20-%20ISS%202%20%28traced%29.json) (the CAD file: `19xx - 742-02-001 - LINE RECEIVER & REGISTER ENTRY CONTROL SCHEMATIC - ISS 2 (traced).dxf`).
 
 ## Full text
 
